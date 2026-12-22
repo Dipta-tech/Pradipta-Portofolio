@@ -146,7 +146,9 @@ const fine=matchMedia("(pointer: fine)").matches;
 
 $("nProj").textContent=projects.length;
 $("nBadge").textContent=badges.length;$("bTotal").textContent=badges.length;
-$("nCert").textContent=certs.length;
+// total certificates earned (more than are shown below) — edit this number
+const CERT_TOTAL="45+";
+$("nCert").textContent=CERT_TOTAL;
 
 // marquee (second copy is decorative so the loop is seamless)
 const mq=marquee.map(m=>`<span>${esc(m)}</span>`).join("");
@@ -264,8 +266,8 @@ if(!reduce){let w=0,i=words[0].length,del=true;const rot=$("rot");
   setTimeout(tick,1800)}
 
 // ---- hero numbers count up once on load
-if(!reduce)document.querySelectorAll(".figs strong[id]").forEach(el=>{const n=+el.textContent,t0=performance.now();
-  const step=t=>{const p=Math.min((t-t0)/900,1);el.textContent=Math.round(n*(1-(1-p)**3));if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
+if(!reduce)document.querySelectorAll(".figs strong[id]").forEach(el=>{const n=parseInt(el.textContent),suf=el.textContent.replace(/^\d+/,""),t0=performance.now();
+  const step=t=>{const p=Math.min((t-t0)/900,1);el.textContent=Math.round(n*(1-(1-p)**3))+suf;if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)});
 
 // ---- hero parallax: cards drift with the pointer
 const stage=$("stage");
