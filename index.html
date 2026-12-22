@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pradipta Pramatya Panhar</title>
+<meta name="claude:search" content="An interactive personal portfolio of an informatics student focused on cybersecurity, networking, AI and cloud. Visitors jump anywhere with a Ctrl+K command palette, type commands into a small terminal, highlight a focus area across the page, filter GitHub projects, browse event photos, search certificates and sort a wall of Google Developer badges. It looks like a polished online CV with a vermilion hero framing a black-and-white portrait, floating stat cards, timelines and card grids.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@600;800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="prog" id="prog" aria-hidden="true"></div>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top"><img src="img/profile.jpg" alt="">Dipta<i>.</i></a>
+  <div class="links scroll">
+    <a href="#about">About</a>
+    <a href="#focus">Focus</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#skills">Skills</a>
+    <a href="#certs">Certificates</a>
+    <a href="#badges">Badges</a>
+    <a href="#education">Education</a>
+  </div>
+  <button class="kbtn" id="openK" aria-label="Search the portfolio"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+</div></nav>
+
+<div class="lensbar" id="lensbar" hidden>
+  <span>Highlighting <b id="lensName"></b> across the page</span>
+  <button class="chip" id="lensClear">Show everything</button>
+</div>
+
+<header class="hero" id="top">
+  <div class="txt">
+    <p class="kick"><span class="live"></span>Informatics student · aspiring cloud engineer · Yogyakarta</p>
+    <h1>Pradipta Pramatya Panhar</h1>
+    <p class="rot">Focused on <span id="rot">cybersecurity</span></p>
+    <p class="lede">Learning how systems are secured, connected and scaled — through CTF competitions, threat monitoring, data analysis and hands-on work with Linux, Docker and databases.</p>
+    <div class="figs">
+      <div><strong id="nProj">8</strong><span>projects</span></div>
+      <div><strong id="nCert">12</strong><span>certificates</span></div>
+      <div><strong id="nBadge">13</strong><span>Google Dev badges</span></div>
+      <div><strong class="a">0.9982</strong><span>best image-model score</span></div>
+    </div>
+    <div class="cta">
+      <a class="btn p" href="#experience">See experience</a>
+      <a class="btn" href="https://github.com/Dipta-tech" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="btn" href="https://www.linkedin.com/in/pradipta-pramatya-049254334/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    </div>
+  </div>
+  <div class="stage" id="stage">
+    <figure class="shot" data-depth="6">
+      <img src="img/portrait.jpg" alt="Black-and-white portrait of Pradipta Pramatya Panhar in a suit, adjusting his tie">
+      <figcaption>Pradipta Pramatya Panhar</figcaption>
+    </figure>
+    <div class="float f1" data-depth="18"><span class="trophy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 20h8"/></svg></span><span><b>2nd Winner</b>Startup Hackathon 2026</span></div>
+    <div class="float f2" data-depth="26"><b>0.9982</b><span>F1 score · Satria Data</span></div>
+    <div class="float f3" data-depth="14"><span class="gdots"><i></i><i></i><i></i><i></i></span><span><b>13 badges</b>Google Developer Program</span></div>
+    <span class="tag">Now · Cyber security</span>
+  </div>
+</header>
+
+<div class="marquee" aria-label="Organisations and tools">
+  <div class="track" id="track"></div>
+</div>
+
+<section class="band" id="about"><div class="wrap">
+  <div class="head"><h2>About me</h2><p>Who I am and what I'm working towards.</p></div>
+  <div class="about">
+    <aside class="bio">
+      <div class="who"><img class="ava" src="img/profile.jpg" alt="Portrait of Pradipta Pramatya Panhar"><div><b>Pradipta Pramatya Panhar</b><span>Informatics · UII</span></div></div>
+      <dl>
+        <dt>Goes by</dt><dd>Dipta · He/Him</dd>
+        <dt>Based in</dt><dd>Yogyakarta, Indonesia</dd>
+        <dt>Studying</dt><dd>Informatics, Universitas Islam Indonesia (2024 – now)</dd>
+        <dt>Training</dt><dd>CyLab Security Academy · Cisco Networking Academy</dd>
+        <dt>English</dt><dd>TOEFL-like test, score 533 (2023)</dd>
+        <dt>GitHub</dt><dd><a href="https://github.com/Dipta-tech" target="_blank" rel="noopener">Dipta-tech</a></dd>
+        <dt>Google Dev</dt><dd><a href="https://g.dev/Pradiptaa" target="_blank" rel="noopener">g.dev/Pradiptaa</a></dd>
+      </dl>
+      <div class="cta">
+        <a class="btn p" href="https://www.linkedin.com/in/pradipta-pramatya-049254334/" target="_blank" rel="noopener">Connect ↗</a>
+        <button class="btn" id="copyLink">Copy profile link</button>
+      </div>
+    </aside>
+    <div class="story">
+      <p class="big">I'm an Informatics student at Universitas Islam Indonesia with a strong focus on <mark>cybersecurity</mark>, <mark>cloud computing</mark> and <mark>network infrastructure</mark>.</p>
+      <p>I'm drawn to how systems are secured, connected and scaled — from securing applications and networks to deploying them reliably in cloud environments.</p>
+      <p>On the security side, I train through CyLab Security Academy (formerly picoCTF), working on web exploitation, cryptography and reverse engineering challenges. On the infrastructure side, I've worked hands-on with Linux, Docker and container-based deployments, building projects with web services, databases and microservice architectures.</p>
+      <p>I'm also strengthening my network fundamentals, and exploring medical technology — how technology can support healthcare systems and patient care. The goal: grow into someone who can build and secure real-world systems.</p>
+      <div class="term" id="term">
+        <div class="tbar"><i></i><i></i><i></i><span>dipta@portfolio: ~</span></div>
+        <div class="tout" id="tout" aria-live="polite"></div>
+        <form id="tform" autocomplete="off"><label for="tin">$</label><input id="tin" spellcheck="false" placeholder="type a command, e.g. help" aria-label="Terminal command"></form>
+        <div class="tchips" id="tchips"></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band tint" id="focus"><div class="wrap">
+  <div class="head"><h2>What I focus on</h2><p>Pick an area to highlight the experience, skills and certificates behind it.</p></div>
+  <div class="tiles" id="tiles" role="group" aria-label="Focus areas"></div>
+</div></section>
+
+<section class="band" id="experience"><div class="wrap">
+  <div class="head"><h2>Experience</h2><p>Newest first.</p></div>
+  <ol class="tl" id="tl"></ol>
+</div></section>
+
+<section class="band tint" id="projects"><div class="wrap">
+  <div class="head"><h2>Projects</h2><div class="bar" id="pbar" role="group" aria-label="Filter projects"></div></div>
+  <div class="feat" id="feat"></div>
+  <div class="mini" id="mini"></div>
+  <p class="more"><a class="btn" href="https://github.com/Dipta-tech?tab=repositories" target="_blank" rel="noopener">All repositories on GitHub ↗</a></p>
+</div></section>
+
+<section class="band dark" id="gallery"><div class="wrap">
+  <div class="head"><h2>In the field</h2><p>Photos from events, demos and builds. Click one to see it full size.</p></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="band" id="skills"><div class="wrap">
+  <div class="head"><h2>Skills</h2><p>Grouped by area, with where each one comes from.</p></div>
+  <div class="skg" id="skg"></div>
+</div></section>
+
+<section class="band tint" id="certs"><div class="wrap">
+  <div class="head"><h2>Licenses &amp; certifications</h2>
+    <label class="search"><span class="sr">Search certificates</span><input id="q" type="search" placeholder="Search: SQL, NVIDIA, security…" autocomplete="off"></label>
+  </div>
+  <div class="bar ibar" id="ibar" role="group" aria-label="Filter by issuer"></div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden>No certificate matches that search.</p>
+</div></section>
+
+<section class="band gdev" id="badges"><div class="wrap">
+  <div class="head"><h2>Google Developer badges</h2>
+    <div class="bar" id="bsort" role="group" aria-label="Sort badges">
+      <button class="chip" data-s="new" aria-pressed="true">Newest</button><button class="chip" data-s="old" aria-pressed="false">Oldest</button><button class="chip" data-s="az" aria-pressed="false">A–Z</button>
+    </div></div>
+  <div class="bstats">
+    <div class="bnum"><strong id="bTotal">13</strong><span>badges earned on the Google Developer Program</span></div>
+    <div class="byears" id="byears"></div>
+  </div>
+  <div class="badges" id="blist"></div>
+  <p class="more"><a class="btn" href="https://g.dev/Pradiptaa" target="_blank" rel="noopener">See profile on g.dev ↗</a></p>
+</div></section>
+
+<section class="band" id="education"><div class="wrap">
+  <div class="head"><h2>Education &amp; training</h2><p>Formal study plus the academies and courses alongside it.</p></div>
+  <div class="edu" id="edu"></div>
+</div></section>
+
+<footer class="band"><div class="wrap">
+  <div>
+    <h2>Let's build — and secure — something <i>together.</i></h2>
+    <small>Certificates are shown as issued; use “Verify” to check one at its source where a link exists.</small>
+  </div>
+  <div class="cta">
+    <a class="btn p" href="https://www.linkedin.com/in/pradipta-pramatya-049254334/" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a class="btn" href="https://github.com/Dipta-tech" target="_blank" rel="noopener">GitHub ↗</a>
+    <a class="btn" href="https://g.dev/Pradiptaa" target="_blank" rel="noopener">g.dev ↗</a>
+  </div>
+</div></footer>
+
+<button class="totop" id="totop" aria-label="Back to top"><svg viewBox="0 0 36 36" aria-hidden="true"><circle class="ring" cx="18" cy="18" r="16" pathLength="100"/><path d="M18 24V12m-5 5 5-5 5 5"/></svg></button>
+
+<dialog id="dlg" aria-label="Image preview">
+  <button class="x" id="dx" aria-label="Close">×</button>
+  <img id="dimg" alt="">
+  <div class="cap"><div><b id="dt"></b><div id="ds"></div></div>
+    <div class="nav"><span id="dc"></span><button id="dp" aria-label="Previous">←</button><button id="dn" aria-label="Next">→</button></div></div>
+</dialog>
+
+<dialog id="cmdk" aria-label="Search the portfolio">
+  <div class="kbox">
+    <label class="kin"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="sr">Search</span><input id="kq" placeholder="Jump to a section, project, certificate…" autocomplete="off" spellcheck="false"></label>
+    <ul id="kl" role="listbox" aria-label="Results"></ul>
+    <p class="khint"><span><kbd>↑</kbd><kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></p>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
