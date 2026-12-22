@@ -144,11 +144,11 @@ const T=a=>a.join(" ");
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const fine=matchMedia("(pointer: fine)").matches;
 
-$("nProj").textContent=projects.length;
+
 $("nBadge").textContent=badges.length;$("bTotal").textContent=badges.length;
-// total certificates earned (more than are shown below) — edit this number
-const CERT_TOTAL="45+";
-$("nCert").textContent=CERT_TOTAL;
+// hero totals (more than are shown below) — edit these numbers
+const PROJ_TOTAL="38", CERT_TOTAL="75+", OLYMPIAD_TOTAL="42";
+$("nProj").textContent=PROJ_TOTAL;$("nCert").textContent=CERT_TOTAL;$("nOly").textContent=OLYMPIAD_TOTAL;
 
 // marquee (second copy is decorative so the loop is seamless)
 const mq=marquee.map(m=>`<span>${esc(m)}</span>`).join("");
