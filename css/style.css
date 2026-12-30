@@ -388,3 +388,29 @@ dialog #ds{opacity:.75}
 .proj:hover .art.pic img{transform:scale(1.05)}
 .proj .art.pic b{position:absolute;inset:auto 0 0;padding:40px 18px 14px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.8));font:800 clamp(30px,3.2vw,42px)/1 "Sofia Sans Condensed",sans-serif}
 .proj .art.pic:focus-visible{outline:3px solid var(--acc);outline-offset:-3px}
+
+/* ---------- hero cards on phones: smaller, and kept clear of the face ---------- */
+@media(max-width:600px){
+ .float{font-size:10.5px;gap:8px;padding:6px 10px 6px 7px;border-radius:12px;line-height:1.25}
+ .float span b{font-size:12px}
+ .float.f1{top:44px;left:4%}
+ .float.f2{top:auto;bottom:128px;right:4%;padding:7px 11px}
+ .float.f2>b{font-size:23px}
+ .float.f3{top:auto;bottom:84px;left:4%}
+ .trophy{width:28px;height:28px;border-radius:8px}
+ .trophy svg{width:17px;height:17px}
+ .gdots{grid-template-columns:repeat(2,8px);gap:3px}
+ .gdots i{width:8px;height:8px}
+}
+
+/* ---------- other phone tidy-ups ---------- */
+@media(max-width:600px){
+ .figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+ .tl .rail{grid-row:1 / span 3}
+ .badges{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .badge{padding:20px 10px 16px}
+ .badge .med{width:72px;height:72px}
+ .badge .med svg{width:36px;height:36px}
+ .badge b{font-size:16px}
+ .badge .new{z-index:1;top:7px;right:7px;font-size:11px;padding:1px 7px}
+}

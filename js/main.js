@@ -128,7 +128,7 @@ const ICON={
 // Photo gallery (img/doc). size: "tall" | "wide" | "" — tags as above.
 const gallery = [
   {src:"img/doc/startup-hackathon-2026.jpg", t:"Startup Hackathon 2026", s:"2nd Winner — Circular Economy & Waste Innovation", pos:"50% 70%", size:"tall", tags:["ai"]},
-  {src:"img/doc/nvidia-dli-workshop.jpg", t:"NVIDIA Deep Learning Institute", s:"Workshop where I earned the Agentic AI certificate · Dec 8, 2026", pos:"50% 35%", size:"tall", tags:["ai"]},
+  {src:"img/doc/nvidia-dli-workshop.jpg", t:"NVIDIA Deep Learning Institute", s:"Competition Building AI Model · Dec 8, 2026", pos:"50% 35%", size:"tall", tags:["ai"]},
   {src:"img/doc/gemastik-2026.jpg", t:"GEMASTIK XIX 2026", s:"With my team at the preliminary-round finalisation, Yogyakarta", pos:"50% 62%", size:"tall", tags:["sec"]}
 ];
 
