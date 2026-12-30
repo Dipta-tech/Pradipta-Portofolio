@@ -360,7 +360,6 @@ dialog #ds{opacity:.75}
  .float.f1 img{width:48px}
  .float.f2>b{font-size:32px}
  .float.f2{bottom:15%;top:auto;right:3%}
- .shot figcaption{display:none}
  .shot{width:min(66%,300px)}
  .tout{height:200px}
 }
@@ -394,9 +393,11 @@ dialog #ds{opacity:.75}
  .float{font-size:10.5px;gap:8px;padding:6px 10px 6px 7px;border-radius:12px;line-height:1.25}
  .float span b{font-size:12px}
  .float.f1{top:44px;left:4%}
- .float.f2{top:auto;bottom:128px;right:4%;padding:7px 11px}
+ .float.f2{top:auto;bottom:max(100px,calc(322px - 44vw));right:4%;padding:7px 11px}
  .float.f2>b{font-size:23px}
- .float.f3{top:auto;bottom:84px;left:4%}
+ /* sits just above the name in the photo; the photo grows with the screen width */
+ .float.f3{top:auto;bottom:max(86px,calc(307px - 44vw));left:4%}
+ .shot figcaption{display:block;padding:28px 12px 9px 14px;font-size:12px}
  .trophy{width:28px;height:28px;border-radius:8px}
  .trophy svg{width:17px;height:17px}
  .gdots{grid-template-columns:repeat(2,8px);gap:3px}
